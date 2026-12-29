@@ -1,0 +1,66 @@
+/* Light clinical theme for the separate preview copy. */
+:root{color-scheme:light;--black:#fff;--black-soft:#f4f8fc;--navy:#e9f2fa;--panel:#fff;--line:#cddfed;--blue:#0869c5;--cyan:#007cae;--text:#142d48;--muted:#49627a;--glow:rgba(8,105,197,.14)}
+body{background:#fff;color:var(--text);background-image:radial-gradient(ellipse at 90% 28%,#eef7ff 0,transparent 35rem)}
+body:before{display:none}
+.site-header,.site-header.scrolled{color:#173450;background:rgba(255,255,255,.96);border-bottom:1px solid #d7e5f1;box-shadow:0 4px 20px rgba(25,69,110,.07);backdrop-filter:blur(15px)}
+.brand,.site-header nav,.site-header nav a,.nav-dropdown>button{color:#173450}
+.brand small,.eyebrow,.breadcrumb,.crumb,.detail-crumb,.dialog-crumb{color:#1769aa}
+.brand b{border-color:#1680c8;box-shadow:none}.brand b:after{background:#007dbb;box-shadow:none}
+nav a:hover,.site-header nav a:hover,.nav-dropdown>button:hover{color:#0766bc;text-shadow:none}
+.nav-cta,.site-header nav .nav-cta{background:#eaf5ff;border-color:#a6cce9;box-shadow:none}.nav-cta span{color:#0766bc}
+.mega-menu,.market-menu,.site-header nav.open{background:#fff;border-color:#cddfed;box-shadow:0 12px 30px rgba(25,69,110,.13)}
+.mega-menu button,.market-menu a,.mega-menu a{color:#254663}.mega-menu button:hover,.market-menu a:hover,.mega-menu a:hover{color:#075da8;background:#e8f4ff}
+.menu-toggle{color:#173450}
+body em{color:#0869c5;text-shadow:none}
+.hero-pin{background-color:#05070d}
+.hero-shade{background:linear-gradient(90deg,rgba(2,5,13,.94),rgba(3,8,19,.67) 47%,rgba(3,8,19,.09) 100%),linear-gradient(0deg,rgba(3,6,15,.56),transparent 42%)}
+.hero-orb{mix-blend-mode:screen;background:radial-gradient(circle,rgba(48,160,255,.29),rgba(11,35,95,.15) 35%,transparent 68%)}
+.hero-content,.hero-content h1{color:#fff}.hero-content>p:not(.eyebrow){color:#e1ebf7}.hero-content .eyebrow{color:#b6dcff}body .hero-content em{color:#70bdff;text-shadow:0 0 26px rgba(22,135,255,.3)}
+.primary{background:linear-gradient(105deg,#0869c5,#007fae);color:#fff;box-shadow:0 6px 18px rgba(8,105,197,.2)}
+.secondary{background:rgba(255,255,255,.9);color:#16466e;border-color:#9dbed8}.text-link{color:#16466e;border-color:#167ac4}
+.products,.why,.contact,.markets,.product-inquiry,.requirement,.market-cta{background:linear-gradient(135deg,#f4f9fe,#fff);border-color:#d3e3ef}
+.about,.partners,.trust-grid article,.market-stats,.market-stats article{border-color:#d3e3ef}
+.signal-card,.product-card,.category-card,.api-card,.resin-card,.region-card,.country-card,.catalogue-shell,.home-product-search,.home-product-result,.search-panel,dialog{background:linear-gradient(145deg,#fff,#f3f8fd);border-color:#cbdfee;color:#142d48;box-shadow:0 8px 24px rgba(35,82,125,.08)}
+.product-card:hover,.category-card:hover,.api-card:hover,.resin-card:hover,.region-card:hover{border-color:#72b4e7;box-shadow:0 12px 28px rgba(35,98,155,.14)}
+.section-head>p,.about-copy,.market-copy>p:not(.eyebrow),.trust-grid p,.contact-copy>p:not(.eyebrow),.category-section header>p,.category-card p,.api-card p,.resin-card p,.catalogue-top>p,.catalogue-table td,.region-copy>p:not(.region-index),.country-card p,.market-cta>div>p:not(.eyebrow),.catalogue-pages p,.result-count,.catalogue-count,.home-product-search p,.detail-intro,.dialog-intro,.data-note p,.api-product-list p{color:#49627a}
+.signal-card span,.product-card>span,.category-card>span,.api-card>span,.resin-card>span,.category-card small,.api-card small,.resin-card small,.region-index,.trust-grid b{color:#146cae}
+.category-card button,.api-card button,.resin-card a,.catalogue-quote,.country-card a,.region-copy button,.catalogue-product,.home-product-result strong,.contact label,.dialog-close,.product-card>b,.partner-row{color:#173c5e}
+.pill-row span,.catalogue-type,.catalogue-pages button,.search-panel button,.data-note{background:#e8f4ff;color:#175e98;border-color:#b7d7ef}
+.contact input,.contact textarea,.catalogue-filters input,.catalogue-filters select,.home-product-search input,.home-product-search select,.search-panel input{background:#fff;color:#183650;border-color:#b8d0e3}
+input::placeholder,textarea::placeholder,.search-panel input::placeholder,.catalogue-filters input::placeholder,.home-product-search input::placeholder{color:#61778c}
+.catalogue-table th{background:#e3f0fb;color:#1b5d91}.catalogue-table td,.catalogue-table-wrap,.detail-grid article,.api-product-list article{border-color:#d2e2ef}
+.catalogue-table tbody tr:hover,.home-product-result:hover{background:#eaf5ff}
+.products-hero,.api-hero,.resins-hero,.markets-hero{background:radial-gradient(circle at 78% 38%,#d7edff,transparent 26rem),linear-gradient(120deg,#fff,#eef7ff);color:#142d48}
+.products-hero>div>p:not(.eyebrow,.breadcrumb),.api-hero-copy>p:not(.eyebrow),.markets-hero-copy>p:not(.eyebrow,.breadcrumb),.markets-hero h2{color:#385670}
+.resins-hero:after{background:linear-gradient(90deg,rgba(255,255,255,.99),rgba(248,252,255,.94) 38%,rgba(235,247,255,.35) 74%,rgba(235,247,255,.08))}.resins-hero-copy>p:not(.eyebrow,.breadcrumb){color:#385670}
+.market-stats{background:#edf6ff}.market-stats strong{color:#0869c5;text-shadow:none}.market-stats span,.country-card h4{color:#385670}
+.country-photo{opacity:.12}.country-card:hover .country-photo{opacity:.18}.region-image{background-image:var(--region-image)}
+.market-visual.globe-stage{background:radial-gradient(circle at 50% 48%,#dceeff,transparent 65%)}
+footer{background:#edf5fc;color:#385670;border-color:#cbdfee}
+dialog::backdrop{background:rgba(20,43,67,.38)}
+.field-error,.form-status{color:#1769aa}.skip-link{background:#173450;color:#fff}
+@media(max-width:650px){.site-header nav.open{background:#fff}.resins-hero:after{background:linear-gradient(90deg,rgba(255,255,255,.98),rgba(248,252,255,.83))}}
+
+/* Stronger ink on light surfaces and the original dark image treatment on the homepage. */
+body{color:#10283f;font-weight:500}
+h1,h2,h3,h4,.catalogue-product{color:#10283f;font-weight:750}
+body em{color:#075da9;font-weight:650}
+.site-header nav,.site-header nav a,.nav-dropdown>button,.brand{font-weight:750}
+.eyebrow,.breadcrumb,.crumb,.detail-crumb,.dialog-crumb{color:#12588e;font-weight:700}
+.section-head>p,.about-copy,.market-copy>p:not(.eyebrow),.trust-grid p,.contact-copy>p:not(.eyebrow),.category-section header>p,.category-card p,.api-card p,.resin-card p,.catalogue-top>p,.catalogue-table td,.region-copy>p:not(.region-index),.country-card p,.market-cta>div>p:not(.eyebrow),.catalogue-pages p,.result-count,.catalogue-count,.home-product-search p,.detail-intro,.dialog-intro,.data-note p,.api-product-list p{color:#304b63;font-weight:550}
+.category-card h3,.api-card h3,.resin-card h3,.product-card h3,.region-copy h3,.country-card h4,.signal-card strong,.trust-grid h3{color:#10283f;font-weight:800}
+.category-card button,.api-card button,.resin-card a,.catalogue-quote,.country-card a,.region-copy button,.text-link,.product-card>b,.contact label{color:#124d7d;font-weight:800}
+.signal-card span,.product-card>span,.category-card>span,.api-card>span,.resin-card>span,.category-card small,.api-card small,.resin-card small,.region-index,.trust-grid b,.catalogue-product-meta{color:#155b91;font-weight:700}
+.hero-content h1,.hero-content h2{color:#fff;font-weight:700}
+
+/* Use the supplied ConnectCare symbol at a readable size on every page. */
+.brand{gap:10px;align-items:center;color:#10283f;font-size:15px;font-weight:800;letter-spacing:.09em}
+.brand b{display:block;flex:0 0 40px;width:40px;height:40px;border:0;border-radius:0;background:url('assets/connectcare-mark.png') center/contain no-repeat;box-shadow:none}
+.brand b:after{content:none}
+.brand small{font-size:8px;font-weight:800;letter-spacing:.22em;color:#155b91;margin-top:5px}
+footer .brand b{flex-basis:40px}
+@media(max-width:650px){.brand{font-size:13px;gap:8px}.brand b,footer .brand b{width:35px;height:35px;flex-basis:35px}.brand small{font-size:7px}}
+.floating-whatsapp{position:fixed;right:22px;bottom:22px;z-index:30;display:grid;place-items:center;width:52px;height:52px;border:2px solid #fff;border-radius:50%;background:#168a4c;color:#fff;box-shadow:0 5px 18px rgba(17,93,52,.3);transition:transform .2s,background .2s}
+.floating-whatsapp svg{width:29px;height:29px}.floating-whatsapp:hover{background:#11743e;transform:translateY(-2px)}.floating-whatsapp:focus-visible{outline:3px solid #0874c7;outline-offset:3px}
+@media(max-width:650px){.floating-whatsapp{right:15px;bottom:15px;width:46px;height:46px}.floating-whatsapp svg{width:26px;height:26px}}
+#products .catalogue-section{padding:0}

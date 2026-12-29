@@ -1,0 +1,3 @@
+/* A compact, message-first hero with no scrolling instruction or counter. */
+.hero{height:190vh}.hero-pin{background:#05070d url("assets/frames/frame_000001.jpg?v=enhanced-240-v1") center/cover no-repeat}
+@media(max-width:650px){.hero{height:160vh}}

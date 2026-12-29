@@ -1,0 +1,38 @@
+/* Central catalogue source. Add product objects here or replace this file with a CMS/API response. */
+window.API_CATALOG = {
+  categories: [
+    ['cardiovascular','Cardiovascular APIs','APIs supporting cardiovascular and related therapeutic applications.'],
+    ['antidiabetic','Antidiabetic APIs','Ingredients for diabetes management and metabolic care.'],
+    ['anti-infective','Anti-Infective APIs','Therapeutic ingredients for infection-related applications.'],
+    ['antibiotic','Antibiotic APIs','APIs supporting antibacterial treatment programmes.'],
+    ['antiviral','Antiviral APIs','Ingredients for antiviral research and formulation.'],
+    ['gastrointestinal','Gastrointestinal APIs','APIs for digestive and gastrointestinal applications.'],
+    ['cns-neurology','CNS / Neurology APIs','Ingredients for central nervous system applications.'],
+    ['pain-management','Pain Management APIs','APIs supporting pain-relief product development.'],
+    ['anti-inflammatory','Anti-Inflammatory APIs','Ingredients for anti-inflammatory applications.'],
+    ['respiratory','Respiratory APIs','APIs for respiratory healthcare products.'],
+    ['allergy-antihistamine','Allergy & Antihistamine APIs','Ingredients supporting allergy-care formulations.'],
+    ['oncology','Oncology & Anticancer APIs','Specialist APIs for oncology-related programmes.'],
+    ['urology','Urology APIs','Ingredients for urology therapeutic applications.'],
+    ['nephrology','Nephrology APIs','APIs for renal and nephrology requirements.'],
+    ['hepatology','Hepatology APIs','Ingredients for hepatology and liver-care applications.'],
+    ['endocrine-hormonal','Endocrine & Hormonal APIs','APIs for endocrine and hormonal therapies.'],
+    ['gynecology','Gynecology APIs','Ingredients for women’s health and gynecology.'],
+    ['dermatology','Dermatology APIs','APIs for dermatology and skin-care applications.'],
+    ['ophthalmic','Ophthalmic APIs','Ingredients for ophthalmic product development.'],
+    ['hematology','Hematology APIs','APIs for hematology therapeutic applications.'],
+    ['anticoagulant','Anticoagulant APIs','Ingredients for anticoagulant product requirements.'],
+    ['immunosuppressant','Immunosuppressant APIs','Specialist APIs for immunosuppressive therapies.'],
+    ['psychiatric','Psychiatric APIs','Ingredients for psychiatric and behavioural health products.'],
+    ['vitamins-nutraceutical','Vitamins & Nutraceutical APIs','API solutions for vitamin and wellness-led products.'],
+    ['anesthetic','Anesthetic APIs','Ingredients for anesthetic product programmes.'],
+    ['anti-ulcer','Anti-Ulcer APIs','APIs for acid-control and anti-ulcer applications.'],
+    ['thyroid','Thyroid APIs','Ingredients for thyroid treatment products.'],
+    ['bone-joint','Bone & Joint APIs','APIs supporting bone and joint health products.'],
+    ['fertility','Fertility APIs','Ingredients for fertility and reproductive health.'],
+    ['emergency-critical-care','Emergency & Critical Care APIs','APIs for acute and critical care requirements.'],
+    ['rare-disease','Rare Disease APIs','Specialist sourcing support for rare disease programmes.'],
+    ['weight-management','Weight Management & Anti-Obesity APIs','APIs for weight-management product requirements.']
+  ].map(([slug, name, description]) => ({ slug, name, description })),
+  products: []
+};

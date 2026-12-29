@@ -1,0 +1,44 @@
+/* Restrained, pointer-responsive light over the existing dark presentation. */
+.cc-aurora, .cc-pointer-light {
+  position: fixed;
+  pointer-events: none;
+  z-index: 4;
+  mix-blend-mode: screen;
+}
+.cc-aurora {
+  inset: -18%;
+  opacity: .52;
+  background:
+    radial-gradient(ellipse at 12% 26%, rgba(46,91,255,.22), transparent 30%),
+    radial-gradient(ellipse at 84% 37%, rgba(108,42,220,.20), transparent 28%),
+    radial-gradient(ellipse at 78% 74%, rgba(0,173,212,.16), transparent 25%),
+    linear-gradient(125deg, transparent 34%, rgba(83,64,218,.10) 41%, rgba(0,150,225,.12) 43%, transparent 49%);
+  will-change: transform;
+}
+.cc-pointer-light {
+  left: 0;
+  top: 0;
+  width: min(560px, 75vw);
+  height: min(560px, 75vw);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+.cc-pointer-light::before, .cc-pointer-light::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+}
+.cc-pointer-light::before {
+  background: radial-gradient(ellipse at center, rgba(20,142,255,.24), rgba(74,54,225,.12) 36%, transparent 70%);
+}
+.cc-pointer-light::after {
+  background: radial-gradient(ellipse at 62% 40%, rgba(0,210,230,.13), transparent 44%);
+}
+@media (pointer: coarse), (max-width: 700px) {
+  .cc-pointer-light { display: none; }
+  .cc-aurora { opacity: .32; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cc-pointer-light, .cc-aurora { display: none; }
+}

@@ -1,0 +1,59 @@
+/* ConnectCare's cinematic theme for the independent preview site. */
+:root{color-scheme:dark;--black:#060a12;--black-soft:#0a111e;--navy:#101d30;--panel:#101c2d;--line:rgba(105,172,230,.24);--blue:#329cff;--cyan:#35c6f4;--text:#f2f7ff;--muted:#b1c3d8;--glow:rgba(31,139,255,.23)}
+body{background:#060a12;background-image:radial-gradient(ellipse at 92% 24%,#101f37 0,transparent 34rem);color:#eaf3ff;font-weight:500}
+body:before{display:none}
+body h1,body h2,body h3,body h4,body .catalogue-product{color:#f2f7ff}
+body em{color:#62bcff;font-weight:600;text-shadow:0 0 25px rgba(30,145,255,.17)}
+body p,body .about-copy,body .section-head>p,body .market-copy>p:not(.eyebrow),body .trust-grid p,body .contact-copy>p:not(.eyebrow),body .category-section header>p,body .category-card p,body .api-card p,body .resin-card p,body .catalogue-top>p,body .catalogue-table td,body .region-copy>p:not(.region-index),body .country-card p,body .market-cta>div>p:not(.eyebrow),body .catalogue-pages p,body .result-count,body .catalogue-count,body .detail-intro,body .dialog-intro,body .data-note p,body .api-product-list p{color:#b6c8dc}
+body .eyebrow,body .breadcrumb,body .crumb,body .detail-crumb,body .dialog-crumb,body .brand small{color:#89c9ff}
+body .site-header,body .site-header.scrolled{background:rgba(6,11,20,.88);color:#f0f6ff;border-color:var(--line);box-shadow:0 8px 32px rgba(0,0,0,.22);backdrop-filter:blur(18px)}
+body .brand,body .site-header nav,body .site-header nav a,body .nav-dropdown>button,body nav a:hover,body .site-header nav a:hover{color:#edf6ff}
+body .brand b{filter:drop-shadow(0 0 8px rgba(54,157,255,.35))}
+body .nav-cta,body .site-header nav .nav-cta{background:#10263e;border-color:#286397}
+body .nav-cta span,body .menu-toggle{color:#83caff}
+body .mega-menu,body .market-menu,body .site-header nav.open{background:#0b1525;border-color:var(--line);box-shadow:0 18px 40px rgba(0,0,0,.4)}
+body .mega-menu button,body .market-menu a,body .mega-menu a{color:#c7def3}
+body .mega-menu button:hover,body .market-menu a:hover,body .mega-menu a:hover{color:#fff;background:#173453}
+body .hero-pin{background-color:#05070d}
+body .hero-shade{background:linear-gradient(90deg,rgba(2,5,13,.94),rgba(3,8,19,.67) 47%,rgba(3,8,19,.09) 100%),linear-gradient(0deg,rgba(3,6,15,.56),transparent 42%)}
+body .hero-orb{mix-blend-mode:screen;background:radial-gradient(circle,rgba(48,160,255,.24),transparent 68%)}
+body .hero-content,body .hero-content h1{color:#fff}
+body .hero-content em{color:#71c1ff}
+body .products,body .why,body .contact,body .markets,body .product-inquiry,body .requirement,body .market-cta{background:linear-gradient(135deg,#0b1525,#060a12);border-color:var(--line)}
+body .signal-card,body .product-card,body .category-card,body .api-card,body .resin-card,body .region-card,body .country-card,body .catalogue-shell,body .home-product-search,body .home-product-result,body .search-panel,body dialog{background:linear-gradient(145deg,#111f33,#0a1321);border-color:var(--line);color:#eef6ff;box-shadow:0 14px 38px rgba(0,0,0,.22)}
+body .product-card:hover,body .category-card:hover,body .api-card:hover,body .resin-card:hover,body .region-card:hover{border-color:#438dcc;box-shadow:0 18px 42px rgba(0,73,155,.19)}
+body .category-card button,body .api-card button,body .resin-card a,body .catalogue-quote,body .country-card a,body .region-copy button,body .text-link,body .product-card>b,body .contact label,body .dialog-close,body .partner-row{color:#d7ebff}
+body .signal-card span,body .product-card>span,body .category-card>span,body .api-card>span,body .resin-card>span,body .category-card small,body .api-card small,body .resin-card small,body .region-index,body .trust-grid b,body .catalogue-product-meta{color:#78beff}
+body .primary{background:linear-gradient(105deg,#0877db,#008dbb);color:#fff;box-shadow:0 7px 24px rgba(0,120,240,.23)}
+body .secondary{background:rgba(10,23,42,.48);color:#eff7ff;border-color:#7babc9}
+body .pill-row span,body .catalogue-type,body .catalogue-pages button,body .search-panel button,body .data-note{background:#132b45;color:#a9d9ff;border-color:#315776}
+body .contact input,body .contact textarea,body .catalogue-filters input,body .catalogue-filters select,body .home-product-search input,body .home-product-search select,body .search-panel input{background:#0a1524;color:#eaf4ff;border-color:#335570}
+body input::placeholder,body textarea::placeholder{color:#8fa8c0}
+body .catalogue-table th{background:#142a42;color:#9cd3ff}
+body .catalogue-table td,body .catalogue-table-wrap,body .detail-grid article,body .api-product-list article{border-color:var(--line)}
+body .catalogue-table tbody tr:hover,body .home-product-result:hover{background:#142b43}
+body .products-hero,body .api-hero,body .resins-hero,body .markets-hero{background:radial-gradient(circle at 78% 38%,rgba(22,120,235,.22),transparent 28rem),linear-gradient(120deg,#060a12,#0d1b30);color:#f2f7ff}
+body .products-hero>div>p:not(.eyebrow,.breadcrumb),body .api-hero-copy>p:not(.eyebrow),body .markets-hero-copy>p:not(.eyebrow,.breadcrumb),body .markets-hero h2,body .resins-hero-copy>p:not(.eyebrow,.breadcrumb){color:#c0d1e3}
+body .resins-hero:after{background:linear-gradient(90deg,rgba(3,8,17,.94),rgba(5,14,27,.74) 43%,rgba(4,12,25,.08))}
+body .market-stats{background:#101e31}body .market-stats strong{color:#70bdff}body .market-stats span,body .country-card h4{color:#c0d1e3}
+body .country-photo{opacity:.28}body .country-card:hover .country-photo{opacity:.42}
+body .market-visual.globe-stage{background:radial-gradient(circle at 50% 48%,#142f50,transparent 65%)}
+body footer{background:#080f1b;color:#a9bed4;border-color:var(--line)}
+body dialog::backdrop{background:rgba(0,4,12,.75)}
+body .field-error,body .form-status,body .footer-contact a,body .contact-details a{color:#a9d7ff}
+body .skip-link{background:#e5f3ff;color:#10283f}
+.cinematic-cursor{position:fixed;top:0;left:0;width:26px;height:26px;border:1px solid rgba(107,196,255,.65);border-radius:50%;pointer-events:none;z-index:200;opacity:0;transform:translate(-50%,-50%);transition:opacity .2s,width .25s,height .25s;box-shadow:0 0 15px rgba(50,156,255,.22)}
+.cinematic-cursor.is-active{width:42px;height:42px;background:rgba(50,156,255,.07)}
+@media(max-width:650px){body .resins-hero:after{background:linear-gradient(90deg,rgba(3,8,17,.94),rgba(5,14,27,.7))}}
+@media(pointer:coarse),(prefers-reduced-motion:reduce){.cinematic-cursor{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body .reveal{opacity:1;transform:none;transition:none}}
+
+body .brand{gap:10px;align-items:center;font-size:15px;font-weight:800;letter-spacing:.09em}
+body .brand b{display:block;flex:0 0 40px;width:40px;height:40px;border:0;border-radius:0;background:url('assets/connectcare-mark.png') center/contain no-repeat;box-shadow:none}
+body .brand b:after{content:none}
+body .brand small{font-size:8px;font-weight:800;letter-spacing:.22em;margin-top:5px}
+.floating-whatsapp{position:fixed;right:22px;bottom:22px;z-index:30;display:grid;place-items:center;width:52px;height:52px;border:2px solid #c9f7db;border-radius:50%;background:#168a4c;color:#fff;box-shadow:0 5px 18px rgba(17,93,52,.3);transition:transform .2s,background .2s}
+.floating-whatsapp svg{width:29px;height:29px}.floating-whatsapp:hover{background:#11743e;transform:translateY(-2px)}
+.floating-whatsapp:focus-visible{outline:3px solid #76c6ff;outline-offset:3px}
+body #products .catalogue-section{padding:0}
+@media(max-width:650px){body .brand{font-size:13px;gap:8px}body .brand b{width:35px;height:35px;flex-basis:35px}body .brand small{font-size:7px}.floating-whatsapp{right:15px;bottom:15px;width:46px;height:46px}.floating-whatsapp svg{width:26px;height:26px}}
